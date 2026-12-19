@@ -11,9 +11,9 @@ Tracker has no required online services. Movie and book artwork lookup is option
 
 ## Run the app
 
-Download `release/Tracker.app.zip` from this repository, unzip it, then move `Tracker.app` to Applications. Open Tracker from Finder or Launchpad.
+Download and open the [Tracker v1.0.0 macOS disk image](https://github.com/zepstrr/tracker-macos/raw/refs/heads/main/release/Tracker-v1.0.0-macOS.dmg). In the Finder window, drag `Tracker.app` onto `Applications`. Then open Tracker from Launchpad or Applications.
 
-The checked-in app bundle is provided for convenience. It is locally built and not notarized; macOS may ask you to confirm opening it.
+The app is not notarized. If macOS blocks its first launch, Control-click Tracker in Applications and choose **Open**.
 
 ## Build from source
 
