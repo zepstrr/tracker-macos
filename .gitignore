@@ -1,0 +1,17 @@
+# Personal library and backups
+*.json
+!Package.swift
+!package.json
+!package-lock.json
+data/
+backups/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Build output
+.build/
+.DS_Store
+*.xcuserstate
